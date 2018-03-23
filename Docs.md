@@ -1,1 +1,1 @@
-Welcome to the hydra-gateway-service wiki!
+Please look inside the Docs folder on the Janus repository for documentation.
